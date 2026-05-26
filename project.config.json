@@ -1,0 +1,36 @@
+{
+  "description": "VulnInfo root project config",
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "folder",
+        "value": "server"
+      },
+      {
+        "type": "folder",
+        "value": "node_modules"
+      },
+      {
+        "type": "folder",
+        "value": "server/node_modules"
+      },
+      {
+        "type": "folder",
+        "value": "server/dist"
+      }
+    ]
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "compileType": "miniprogram",
+  "libVersion": "latest",
+  "appid": "touristappid",
+  "projectname": "vulninfo",
+  "miniprogramRoot": "miniprogram/",
+  "condition": {}
+}

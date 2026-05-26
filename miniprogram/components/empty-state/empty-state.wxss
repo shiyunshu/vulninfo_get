@@ -1,0 +1,16 @@
+.empty {
+  padding: 64rpx 24rpx;
+  text-align: center;
+  color: #6b7280;
+}
+
+.title {
+  color: #111827;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.desc {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+}

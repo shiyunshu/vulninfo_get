@@ -1,0 +1,45 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/vulnerabilities/vulnerabilities",
+    "pages/vulnerability-detail/vulnerability-detail",
+    "pages/search/search",
+    "pages/favorites/favorites",
+    "pages/subscriptions/subscriptions",
+    "pages/mine/mine",
+    "pages/reference-detail/reference-detail",
+    "pages/reference-webview/reference-webview"
+  ],
+  "window": {
+    "navigationBarTitleText": "漏洞情报",
+    "navigationBarBackgroundColor": "#111827",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f3f4f6"
+  },
+  "tabBar": {
+    "color": "#6b7280",
+    "selectedColor": "#2563eb",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/vulnerabilities/vulnerabilities",
+        "text": "漏洞"
+      },
+      {
+        "pagePath": "pages/search/search",
+        "text": "搜索"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents"
+}

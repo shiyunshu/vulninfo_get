@@ -1,0 +1,17 @@
+<view class="page">
+  <view class="panel form">
+    <input value="{{value}}" placeholder="输入产品、厂商或关键词" bindinput="onInput" />
+    <button class="primary-button" bindtap="add">新增订阅</button>
+  </view>
+
+  <view class="panel list">
+    <view wx:for="{{items}}" wx:key="id" class="item">
+      <view>
+        <view class="item-title">{{item.value}}</view>
+        <view class="muted">{{item.type}} / {{item.enabled ? '启用' : '停用'}}</view>
+      </view>
+      <view class="delete" data-id="{{item.id}}" bindtap="remove">删除</view>
+    </view>
+    <view wx:if="{{!items.length}}" class="empty">暂无订阅</view>
+  </view>
+</view>

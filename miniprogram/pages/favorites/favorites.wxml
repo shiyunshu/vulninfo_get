@@ -1,0 +1,7 @@
+<view class="page">
+  <loading-state wx:if="{{loading}}" />
+  <block wx:else>
+    <vuln-card wx:for="{{items}}" wx:key="id" item="{{item}}" bind:select="goDetail" />
+    <empty-state wx:if="{{!items.length}}" title="暂无收藏" desc="在漏洞详情页收藏后会显示在这里" />
+  </block>
+</view>

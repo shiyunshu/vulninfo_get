@@ -1,0 +1,45 @@
+.form {
+  padding: 24rpx;
+  margin-bottom: 24rpx;
+}
+
+input {
+  height: 76rpx;
+  margin-bottom: 16rpx;
+  padding: 0 20rpx;
+  border: 1rpx solid #d1d5db;
+  border-radius: 8rpx;
+  background: #ffffff;
+}
+
+.list {
+  overflow: hidden;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22rpx;
+  border-bottom: 1rpx solid #e5e7eb;
+}
+
+.item:last-child {
+  border-bottom: 0;
+}
+
+.item-title {
+  color: #111827;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.delete {
+  color: #dc2626;
+}
+
+.empty {
+  padding: 48rpx;
+  color: #6b7280;
+  text-align: center;
+}

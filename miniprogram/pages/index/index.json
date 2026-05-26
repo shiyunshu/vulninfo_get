@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "漏洞情报",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "vuln-card": "/components/vuln-card/vuln-card",
+    "empty-state": "/components/empty-state/empty-state",
+    "loading-state": "/components/loading-state/loading-state"
+  }
+}

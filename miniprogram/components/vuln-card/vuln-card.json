@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "severity-tag": "/components/severity-tag/severity-tag",
+    "poc-badge": "/components/poc-badge/poc-badge"
+  }
+}

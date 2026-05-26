@@ -1,0 +1,5 @@
+<web-view wx:if="{{url}}" src="{{url}}" binderror="onWebviewError"></web-view>
+<view wx:else class="fallback">
+  <view class="title">无法打开链接</view>
+  <view class="desc">链接地址为空或格式不正确</view>
+</view>

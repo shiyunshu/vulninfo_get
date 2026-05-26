@@ -1,0 +1,39 @@
+.profile {
+  padding: 28rpx;
+  margin-bottom: 24rpx;
+}
+
+.name {
+  margin-bottom: 8rpx;
+  color: #111827;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.profile button {
+  margin-top: 24rpx;
+}
+
+.menu {
+  overflow: hidden;
+}
+
+.menu-item {
+  height: 88rpx;
+  padding: 0 24rpx;
+  border-bottom: 1rpx solid #e5e7eb;
+  background: #ffffff;
+  color: #111827;
+  line-height: 88rpx;
+}
+
+.menu-item:last-child {
+  border-bottom: 0;
+}
+
+.health {
+  margin-top: 24rpx;
+  padding: 24rpx;
+  color: #374151;
+  line-height: 1.7;
+}

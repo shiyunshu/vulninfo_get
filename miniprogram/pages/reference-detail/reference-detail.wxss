@@ -1,0 +1,35 @@
+.reference {
+  padding: 28rpx;
+}
+
+.title {
+  color: #111827;
+  font-size: 34rpx;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.url {
+  margin-top: 18rpx;
+  padding: 18rpx;
+  border-radius: 8rpx;
+  background: #f3f4f6;
+  color: #2563eb;
+  font-size: 24rpx;
+  line-height: 1.5;
+  word-break: break-all;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+  margin-top: 24rpx;
+}
+
+.tips {
+  margin-top: 24rpx;
+  color: #6b7280;
+  font-size: 24rpx;
+  line-height: 1.6;
+}

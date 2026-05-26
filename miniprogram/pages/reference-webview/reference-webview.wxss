@@ -1,0 +1,16 @@
+.fallback {
+  padding: 80rpx 32rpx;
+  color: #6b7280;
+  text-align: center;
+}
+
+.title {
+  color: #111827;
+  font-size: 32rpx;
+  font-weight: 700;
+}
+
+.desc {
+  margin-top: 16rpx;
+  font-size: 26rpx;
+}

@@ -1,0 +1,29 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  height: 40rpx;
+  padding: 0 14rpx;
+  border-radius: 8rpx;
+  font-size: 22rpx;
+  font-weight: 600;
+}
+
+.critical {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.high {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.medium {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.low {
+  background: #dbeafe;
+  color: #1d4ed8;
+}

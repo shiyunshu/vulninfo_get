@@ -1,0 +1,32 @@
+.filters {
+  display: flex;
+  gap: 12rpx;
+  margin-bottom: 20rpx;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.filter {
+  flex: 0 0 auto;
+  height: 58rpx;
+  padding: 0 18rpx;
+  border: 1rpx solid #d1d5db;
+  border-radius: 8rpx;
+  background: #ffffff;
+  color: #374151;
+  font-size: 24rpx;
+  line-height: 58rpx;
+}
+
+.filter.active {
+  border-color: #2563eb;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.load-more {
+  padding: 24rpx;
+  color: #6b7280;
+  text-align: center;
+}

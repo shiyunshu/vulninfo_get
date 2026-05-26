@@ -1,0 +1,16 @@
+<view class="card" bindtap="onTap">
+  <view class="card-head">
+    <severity-tag level="{{item.severity}}" />
+    <poc-badge wx:if="{{showPoc}}" status="{{item.pocStatus}}" />
+  </view>
+  <view class="title">{{item.title}}</view>
+  <view class="meta">
+    <text>{{displayId}}</text>
+    <text>CVSS {{item.cvssScore}}</text>
+  </view>
+  <view class="summary">{{item.summary}}</view>
+  <view class="foot">
+    <text>{{productText}}</text>
+    <text>{{dateText}}</text>
+  </view>
+</view>
